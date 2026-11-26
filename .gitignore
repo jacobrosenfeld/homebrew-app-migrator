@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+inventory.json
+cask.json
+.homebrew-migration-backups/
