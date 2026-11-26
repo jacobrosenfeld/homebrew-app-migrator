@@ -6,6 +6,8 @@ Find installed macOS apps that Homebrew can manage, then optionally replace elig
 
 **Running without flags only displays a report.** Replacements require `--apply`, with confirmation for each app by default.
 
+> **Disclaimer:** This project was vibe coded with GPT 6.1 Sol. Review the code and proposed replacements before using it to modify your installed apps. Use at your own risk.
+
 ## Getting started
 
 ```sh
